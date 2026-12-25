@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Workspace explorer button",
+    "description": "Adds a folder button to the right of the Session header that opens the current workspace directory in the desktop file manager.",
+    "detail": "docs/DETAIL.md"
+  },
+  "open": "Open workspace in file manager",
+  "opening": "Opening the file manager…",
+  "openFailed": "Could not open the file manager",
+  "noWorkspace": "This Session has no workspace directory yet"
+}
